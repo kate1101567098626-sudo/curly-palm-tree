@@ -1,0 +1,649 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MOTORHAUS — премиальный автосервис и инженерия</title>
+<meta name="description" content="MOTORHAUS — демонстрационный сайт премиального автосервиса: плановое ТО, диагностика, ремонт двигателя, трансмиссии, тормозов и подвески. Прозрачная смета, согласование работ, история обслуживания.">
+<meta name="robots" content="noindex,follow">
+<link rel="canonical" href="/industries/auto/demo/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MOTORHAUS">
+<meta property="og:title" content="MOTORHAUS — точность, которую чувствует ваш автомобиль">
+<meta property="og:description" content="Демонстрационный сайт премиального автосервиса: услуги, процесс, команда, цех и онлайн-запись.">
+<meta property="og:locale" content="ru_RU">
+<meta name="theme-color" content="#080A0C">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2032%2032'%3E%3Crect%20width='32'%20height='32'%20rx='6'%20fill='%23080A0C'/%3E%3Cpath%20d='M6%2022V11l5%207%205-7v11'%20fill='none'%20stroke='%23D99A4E'%20stroke-width='1.8'/%3E%3Cpath%20d='M20%2011v11M20%2011h5M20%2017h4'%20fill='none'%20stroke='%23C5CBD0'%20stroke-width='1.6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&family=Manrope:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/industries/auto/demo/assets/auto.css">
+<link rel="modulepreload" href="/industries/auto/demo/assets/three.module.js">
+<link rel="modulepreload" href="/industries/auto/demo/assets/hero3d.js">
+<script>document.documentElement.classList.add('has-hero-cinema');</script>
+<noscript><style>[data-rv]{opacity:1!important;transform:none!important}.hero-canvas{display:none}</style></noscript>
+</head>
+<body>
+
+<a class="skip" href="#main">Перейти к содержанию</a>
+
+<div class="demobar">
+  <span class="note"><b>MOTORHAUS</b> — демонстрационный проект KINETIA</span>
+  <nav aria-label="Демонстрационные переходы">
+    <a href="/industries/auto/crm/">CRM MOTORHAUS</a>
+    <span class="demo-sep" aria-hidden="true"></span>
+    <a href="/industries/auto/">KINETIA · Auto</a>
+  </nav>
+</div>
+
+<header class="site-head" data-head>
+  <div class="head-in">
+    <a class="brand" href="/industries/auto/demo/" aria-label="MOTORHAUS — на главную">
+      <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true">
+        <rect x=".5" y=".5" width="43" height="43" rx="5" fill="none" stroke="currentColor" stroke-opacity=".28"/>
+        <path d="M10 31V14l7 9 7-9v17" fill="none" stroke="#D99A4E" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="M29 14v17M29 14h6M29 22h5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+      </svg>
+      <span class="brand-tx"><b>MOTORHAUS</b><span>Service &amp; Engineering</span></span>
+    </a>
+
+    <nav class="site-nav" aria-label="Основная навигация">
+      <a href="#services">Услуги</a>
+      <a href="#why">Почему мы</a>
+      <a href="#process">Процесс</a>
+      <a href="#team">Команда</a>
+      <a href="#workshop">Цех</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+
+    <div class="head-cta">
+      <a class="head-tel" href="tel:+380443801200">+380 44 380 12 00</a>
+      <button class="btn solid sm" type="button" data-book-open>Записаться</button>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Открыть меню"><span></span></button>
+    </div>
+  </div>
+</header>
+
+<div class="mnav" id="mnav">
+  <nav aria-label="Мобильная навигация">
+    <a href="#services"><small>01</small> Услуги</a>
+    <a href="#why"><small>02</small> Почему мы</a>
+    <a href="#process"><small>03</small> Процесс</a>
+    <a href="#offers"><small>04</small> Предложения</a>
+    <a href="#team"><small>05</small> Команда</a>
+    <a href="#workshop"><small>06</small> Цех</a>
+    <a href="#reviews"><small>07</small> Отзывы</a>
+    <a href="#faq"><small>08</small> FAQ</a>
+    <a href="#contacts"><small>09</small> Контакты</a>
+  </nav>
+  <div class="mnav-foot">
+    <button class="btn solid" type="button" data-book-open>Записаться на обслуживание <span class="arw" aria-hidden="true">→</span></button>
+    <a class="btn ghost" href="/industries/auto/crm/">Открыть CRM-демо</a>
+    <p>Демонстрационный проект KINETIA. Вымышленная компания, автомобили и цены.</p>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- ============ HERO ============ -->
+<section class="hero" data-mh-hero aria-labelledby="hero-title">
+  <div class="hero-bg" aria-hidden="true"></div>
+
+  <div class="hero-stage">
+    <div class="stage-frame">
+      <canvas class="hero-canvas" data-mh-canvas role="img" aria-label="Кинематографичная 3D-модель премиального купе: автомобиль въезжает слева, пересекает тёмную студию и останавливается в трёхчетвертном ракурсе справа"></canvas>
+      <img class="hero-fallback" src="/industries/auto/demo/assets/car-fallback.svg" alt="Силуэт премиального купе в тёмной студии" width="1100" height="620">
+      <div class="stage-loader" data-mh-loader><span>Инициализация сцены</span><i aria-hidden="true"></i></div>
+      <p class="stage-spec" aria-hidden="true"><b>MH · GT CONCEPT</b><span>3D / WEBGL</span><span>STUDIO 01</span></p>
+      <div class="stage-badge" aria-hidden="true"><span></span>Engineered to move</div>
+    </div>
+
+    <div class="stage-ui">
+      <div class="stage-ui-head">
+        <span>Постановка</span>
+        <span>01 / 03</span>
+      </div>
+      <div class="stage-steps" role="group" aria-label="Этапы презентации автомобиля">
+        <button type="button" data-mh-stage="1" aria-pressed="true"><b>01</b><span>Прибытие</span></button>
+        <button type="button" data-mh-stage="2" aria-pressed="false"><b>02</b><span>Презентация</span></button>
+        <button type="button" data-mh-stage="3" aria-pressed="false"><b>03</b><span>Покой</span></button>
+      </div>
+      <div class="stage-readout" data-mh-readout-box aria-live="polite">
+        <span class="stage-num" data-mh-readout>01</span>
+        <div><b data-mh-title>Прибытие</b><p data-mh-text>Автомобиль входит в тёмную студию. Камера сопровождает движение, свет проявляет силуэт.</p></div>
+      </div>
+      <div class="stage-tools">
+        <p class="stage-hint">Наведите курсор для параллакса</p>
+        <button class="stage-replay" type="button" data-mh-replay><span aria-hidden="true">↺</span> Повторить</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap hero-grid">
+    <div class="hero-copy" data-hero-copy>
+      <p class="kicker">Премиальный автосервис · Киев</p>
+      <h1 id="hero-title">Точность, которую <em>чувствует</em> ваш автомобиль.</h1>
+      <p class="lead">Профессиональное обслуживание, точная диагностика и ремонт с прозрачной сметой. Заботимся о каждом автомобиле — от планового ТО до сложных технических работ.</p>
+      <div class="hero-actions">
+        <button class="btn solid" type="button" data-book-open>Записаться на обслуживание <span class="arw" aria-hidden="true">→</span></button>
+        <a class="btn line" href="#services">Наши услуги</a>
+      </div>
+      <dl class="hero-meta">
+        <div><dt>Ответ на заявку</dt><dd>в течение 30 минут</dd></div>
+        <div><dt>Смета</dt><dd>до начала работ</dd></div>
+        <div><dt>Гарантия на работы</dt><dd>по демо-регламенту</dd></div>
+      </dl>
+    </div>
+  </div>
+
+  <div class="hero-foot wrap">
+    <span>ТО · диагностика · двигатель · трансмиссия · тормоза · подвеска · электрика</span>
+    <a class="scroll-hint" href="#services">Листайте <i aria-hidden="true"></i></a>
+  </div>
+</section>
+
+<!-- ============ BAND ============ -->
+<section class="band">
+  <div class="wrap band-grid">
+    <h2 data-rv>Один сервис отвечает за <em>весь автомобиль</em>.</h2>
+    <div class="band-stat" data-rv data-rv-delay="60"><b>12</b><span>направлений работ — от ТО до сложного ремонта</span></div>
+    <div class="band-stat" data-rv data-rv-delay="120"><b>8</b><span>этапов процесса с фиксацией результата</span></div>
+    <div class="band-stat" data-rv data-rv-delay="180"><b>1</b><span>сервис-консультант на связи до выдачи</span></div>
+    <p class="note">Показатели демонстрационные и относятся к вымышленной компании MOTORHAUS. Не являются публичной отчётностью.</p>
+  </div>
+</section>
+
+<!-- ============ SERVICES ============ -->
+<section class="sec sec-services" id="services" aria-labelledby="services-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div data-rv>
+        <p class="kicker">Услуги</p>
+        <h2 class="title" id="services-title">Полный технический цикл — от диагностики до выдачи.</h2>
+      </div>
+      <p class="sec-lead" data-rv data-rv-delay="60">Каждая работа начинается с осмотра и заканчивается проверкой результата. Цены ниже — демонстрационные, не являются коммерческим предложением.</p>
+    </div>
+
+    <div class="svc-toolbar" data-rv>
+      <div class="svc-filter" role="group" aria-label="Фильтр услуг по категории">
+        <button type="button" class="chip on" data-svc-cat="all">Все <span data-svc-count>12</span></button>
+        <button type="button" class="chip" data-svc-cat="ТО">ТО</button>
+        <button type="button" class="chip" data-svc-cat="Диагностика">Диагностика</button>
+        <button type="button" class="chip" data-svc-cat="Двигатель">Двигатель</button>
+        <button type="button" class="chip" data-svc-cat="Трансмиссия">Трансмиссия</button>
+        <button type="button" class="chip" data-svc-cat="Тормоза">Тормоза</button>
+        <button type="button" class="chip" data-svc-cat="Подвеска">Подвеска</button>
+        <button type="button" class="chip" data-svc-cat="Электрика">Электрика</button>
+        <button type="button" class="chip" data-svc-cat="Климат">Климат</button>
+        <button type="button" class="chip" data-svc-cat="Шины">Шины</button>
+        <button type="button" class="chip" data-svc-cat="Жидкости">Жидкости</button>
+        <button type="button" class="chip" data-svc-cat="Запчасти">Запчасти</button>
+      </div>
+      <p class="svc-note">Цены демо · <span data-svc-visible>12</span> из 12</p>
+    </div>
+
+    <div class="svc-grid" data-services-grid aria-live="polite"></div>
+    <p class="empty" data-services-empty hidden>В этой категории услуг нет. Выберите другую категорию.</p>
+  </div>
+</section>
+
+<!-- ============ WHY ============ -->
+<section class="sec sec-why" id="why" aria-labelledby="why-title">
+  <div class="wrap why-grid">
+    <div class="why-copy">
+      <p class="kicker" data-rv>Почему MOTORHAUS</p>
+      <h2 class="title" id="why-title" data-rv data-rv-delay="60">Понятный процесс вместо <em>неизвестности</em>.</h2>
+      <p class="sec-lead" data-rv data-rv-delay="100">Клиент видит состояние автомобиля, состав работ и итоговую стоимость до начала ремонта. Каждое изменение фиксируется в демо-системе сервиса.</p>
+      <div class="why-actions" data-rv data-rv-delay="140">
+        <button class="btn solid" type="button" data-book-open>Записаться на диагностику</button>
+        <a class="btn line" href="#process">Как мы работаем</a>
+      </div>
+    </div>
+    <ul class="why-list">
+      <li data-rv><span class="why-i" aria-hidden="true">01</span><div><b>Прозрачная смета</b><p>Позиции по работам и запчастям с количеством и ценой. Клиент видит итог до согласования.</p></div></li>
+      <li data-rv data-rv-delay="40"><span class="why-i" aria-hidden="true">02</span><div><b>Профессиональная диагностика</b><p>Считывание ошибок, проверка параметров и механическая проверка узлов.</p></div></li>
+      <li data-rv data-rv-delay="80"><span class="why-i" aria-hidden="true">03</span><div><b>Согласование ремонта</b><p>Работы не начинаются без решения клиента. Отказ фиксируется в истории.</p></div></li>
+      <li data-rv data-rv-delay="120"><span class="why-i" aria-hidden="true">04</span><div><b>Квалифицированные техники</b><p>Работы распределяются по специализации: двигатель, электроника, тормоза, шины.</p></div></li>
+      <li data-rv data-rv-delay="160"><span class="why-i" aria-hidden="true">05</span><div><b>История обслуживания</b><p>Пробег, работы, детали и рекомендации сохраняются в карточке автомобиля.</p></div></li>
+      <li data-rv data-rv-delay="200"><span class="why-i" aria-hidden="true">06</span><div><b>Контроль качества</b><p>Финальная проверка и тест перед выдачей автомобиля клиенту.</p></div></li>
+      <li data-rv data-rv-delay="240"><span class="why-i" aria-hidden="true">07</span><div><b>Удобная запись</b><p>Онлайн-запись с выбором услуги, даты, времени и специалиста.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="sec sec-process" id="process" aria-labelledby="process-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div data-rv>
+        <p class="kicker">Как проходит обслуживание</p>
+        <h2 class="title" id="process-title">Восемь шагов, каждый с <em>понятным результатом</em>.</h2>
+      </div>
+      <p class="sec-lead" data-rv data-rv-delay="60">Путь от заявки до выдачи описан так, как он устроен в демо-CRM: заявка, приёмка, осмотр, смета, согласование, ремонт, контроль качества, выдача.</p>
+    </div>
+
+    <ol class="steps">
+      <li data-rv><span class="step-n">01</span><div><b>Запись</b><p>Клиент выбирает услугу, автомобиль и удобное время. Заявка попадает в CRM.</p></div></li>
+      <li data-rv data-rv-delay="40"><span class="step-n">02</span><div><b>Приёмка автомобиля</b><p>Сервис-консультант фиксирует пробег, жалобы и комплектность.</p></div></li>
+      <li data-rv data-rv-delay="80"><span class="step-n">03</span><div><b>Диагностика</b><p>Техник проверяет узлы и зоны автомобиля, отмечает состояние.</p></div></li>
+      <li data-rv data-rv-delay="120"><span class="step-n">04</span><div><b>Смета</b><p>Формируется список работ и деталей с расчётом стоимости.</p></div></li>
+      <li data-rv data-rv-delay="160"><span class="step-n">05</span><div><b>Согласование</b><p>Клиент согласовывает смету полностью или частично. Отказ сохраняется.</p></div></li>
+      <li data-rv data-rv-delay="200"><span class="step-n">06</span><div><b>Ремонт</b><p>Техник выполняет только согласованные работы, отмечая прогресс.</p></div></li>
+      <li data-rv data-rv-delay="240"><span class="step-n">07</span><div><b>Контроль качества</b><p>Проверка результата, тест и фотофиксация перед выдачей.</p></div></li>
+      <li data-rv data-rv-delay="280"><span class="step-n">08</span><div><b>Выдача и история</b><p>Оплата, выдача автомобиля, обновление истории и следующий интервал ТО.</p></div></li>
+    </ol>
+    <p class="note">Демонстрационный сценарий. Реальный регламент зависит от конструкции автомобиля и результатов осмотра.</p>
+  </div>
+</section>
+
+<!-- ============ OFFERS ============ -->
+<section class="sec sec-offers" id="offers" aria-labelledby="offers-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div data-rv>
+        <p class="kicker">Специальные предложения</p>
+        <h2 class="title" id="offers-title">Сезонные пакеты <em>демо-сервиса</em>.</h2>
+      </div>
+      <p class="sec-lead" data-rv data-rv-delay="60">Все предложения вымышленные и служат для демонстрации. Цены и условия не являются публичной офертой.</p>
+    </div>
+
+    <div class="offers">
+      <article class="offer" data-rv>
+        <div class="offer-tag">Пакет 01</div>
+        <h3>Плановое ТО «Базовый»</h3>
+        <p>Масло и масляный фильтр, проверка уровней, осмотр тормозов и подвески, диагностика по регламенту.</p>
+        <ul><li>до 6 л масла</li><li>отметка в истории</li><li>рекомендации на следующий интервал</li></ul>
+        <p class="offer-price"><b>2 400 ₴</b><span>демо-цена</span></p>
+        <button class="btn line full" type="button" data-book-service="sv1">Записаться на пакет</button>
+      </article>
+      <article class="offer offer--hot" data-rv data-rv-delay="60">
+        <div class="offer-tag">Пакет 02 · сезон</div>
+        <h3>Диагностика + тормоза</h3>
+        <p>Компьютерная диагностика, проверка тормозной системы, замер износа дисков и колодок.</p>
+        <ul><li>отчёт по зонам</li><li>замер остаточной толщины</li><li>проверка жидкости</li></ul>
+        <p class="offer-price"><b>2 600 ₴</b><span>демо-цена</span></p>
+        <button class="btn solid full" type="button" data-book-service="sv6">Записаться на пакет</button>
+      </article>
+      <article class="offer" data-rv data-rv-delay="120">
+        <div class="offer-tag">Пакет 03</div>
+        <h3>Шины и геометрия</h3>
+        <p>Сезонная замена комплекта, балансировка колёс, проверка давления и состояния протектора.</p>
+        <ul><li>4 колеса</li><li>балансировка</li><li>рекомендации по хранению</li></ul>
+        <p class="offer-price"><b>900 ₴</b><span>демо-цена</span></p>
+        <button class="btn line full" type="button" data-book-service="sv10">Записаться на пакет</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TEAM ============ -->
+<section class="sec sec-team" id="team" aria-labelledby="team-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div data-rv>
+        <p class="kicker">Команда</p>
+        <h2 class="title" id="team-title">Специалисты, которые <em>отвечают за результат</em>.</h2>
+      </div>
+      <p class="sec-lead" data-rv data-rv-delay="60">Имена, роли и квалификации вымышлены и относятся к демонстрационному персоналу MOTORHAUS.</p>
+    </div>
+    <div class="team-grid" data-team-grid></div>
+    <p class="note">Демонстрационные профили. Не являются реальными сотрудниками или подтверждёнными сертификатами.</p>
+  </div>
+</section>
+
+<!-- ============ WORKSHOP ============ -->
+<section class="sec sec-workshop" id="workshop" aria-labelledby="workshop-title">
+  <div class="wrap workshop-grid">
+    <div class="workshop-copy">
+      <p class="kicker" data-rv>Цех и оборудование</p>
+      <h2 class="title" id="workshop-title" data-rv data-rv-delay="60">Пять боксов, <em>чистая зона</em> и контроль на каждом посту.</h2>
+      <p class="sec-lead" data-rv data-rv-delay="100">Планировка цеха разделена по типам работ: ТО, диагностика, механика, тормоза и подвеска, шиномонтаж. Каждый бокс оснащён под задачи направления.</p>
+      <ul class="equip">
+        <li data-rv><b>Подъёмники</b><span>4–5 т, два поста с масляной станцией</span></li>
+        <li data-rv data-rv-delay="40"><b>Диагностика</b><span>Стенд чтения ошибок и анализа параметров</span></li>
+        <li data-rv data-rv-delay="80"><b>Стенд развала</b><span>Контроль углов установки колёс</span></li>
+        <li data-rv data-rv-delay="120"><b>Шиномонтаж</b><span>Станок и балансировочный стенд</span></li>
+        <li data-rv data-rv-delay="160"><b>Склад</b><span>Адресное хранение деталей и расходников</span></li>
+        <li data-rv data-rv-delay="200"><b>Зона выдачи</b><span>Финальный контроль и передача автомобиля</span></li>
+      </ul>
+      <p class="note">Схема демонстрационная, не является планом реального помещения.</p>
+    </div>
+
+    <figure class="workshop-plan" data-rv data-rv-delay="80">
+      <svg viewBox="0 0 560 460" role="img" aria-label="Схема цеха: пять сервисных боксов, зона приёмки, склад и зона выдачи">
+        <defs>
+          <linearGradient id="planBg" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#14171a"/><stop offset="1" stop-color="#0b0d0f"/>
+          </linearGradient>
+          <pattern id="planGrid" width="28" height="28" patternUnits="userSpaceOnUse">
+            <path d="M28 0H0v28" fill="none" stroke="#ffffff" stroke-opacity=".045"/>
+          </pattern>
+        </defs>
+        <rect width="560" height="460" fill="url(#planBg)"/>
+        <rect width="560" height="460" fill="url(#planGrid)"/>
+        <rect x="26" y="26" width="508" height="408" fill="none" stroke="#C5CBD0" stroke-opacity=".28"/>
+        <text x="26" y="18" fill="#8C969E" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="2">MOTORHAUS / WORKSHOP PLAN</text>
+
+        <g stroke="#C5CBD0" stroke-opacity=".6" fill="none">
+          <rect x="46" y="60" width="284" height="76" rx="3"/>
+          <rect x="46" y="150" width="284" height="76" rx="3"/>
+          <rect x="46" y="240" width="284" height="76" rx="3"/>
+          <rect x="46" y="330" width="284" height="76" rx="3"/>
+        </g>
+        <g font-family="JetBrains Mono, monospace" font-size="10" fill="#C5CBD0" letter-spacing="1.4">
+          <text x="60" y="82">БОКС 01 · ПЛАНОВОЕ ТО</text>
+          <text x="60" y="172">БОКС 02 · ДИАГНОСТИКА</text>
+          <text x="60" y="262">БОКС 03 · МЕХАНИКА</text>
+          <text x="60" y="352">БОКС 04 · ТОРМОЗА / ПОДВЕСКА</text>
+        </g>
+        <g fill="#D99A4E">
+          <rect x="292" y="70" width="22" height="56" rx="2" fill-opacity=".16" stroke="#D99A4E" stroke-opacity=".6"/>
+          <rect x="292" y="160" width="22" height="56" rx="2" fill-opacity=".16" stroke="#D99A4E" stroke-opacity=".6"/>
+          <rect x="292" y="250" width="22" height="56" rx="2" fill-opacity=".16" stroke="#D99A4E" stroke-opacity=".6"/>
+          <rect x="292" y="340" width="22" height="56" rx="2" fill-opacity=".16" stroke="#D99A4E" stroke-opacity=".6"/>
+        </g>
+
+        <rect x="356" y="60" width="158" height="166" rx="3" fill="none" stroke="#C5CBD0" stroke-opacity=".5"/>
+        <rect x="356" y="240" width="158" height="76" rx="3" fill="none" stroke="#C5CBD0" stroke-opacity=".5"/>
+        <rect x="356" y="330" width="158" height="76" rx="3" fill="none" stroke="#C5CBD0" stroke-opacity=".5"/>
+        <g font-family="JetBrains Mono, monospace" font-size="10" fill="#C5CBD0" letter-spacing="1.4">
+          <text x="372" y="84">СКЛАД</text>
+          <text x="372" y="264">ПРИЁМКА</text>
+          <text x="372" y="354">ВЫДАЧА / QC</text>
+        </g>
+        <g stroke="#8C969E" stroke-opacity=".5">
+          <path d="M372 98h126M372 118h126M372 138h126M372 158h126M372 178h126M372 198h126"/>
+        </g>
+        <rect x="372" y="286" width="88" height="16" rx="2" fill="#D99A4E" fill-opacity=".22"/>
+        <rect x="372" y="372" width="126" height="16" rx="2" fill="#19a97a" fill-opacity=".25"/>
+
+        <g font-family="JetBrains Mono, monospace" font-size="9" fill="#8C969E" letter-spacing="1.2">
+          <text x="26" y="418">SCALE 1:120</text>
+          <text x="146" y="418">5 BAYS · 12 SERVICE LINES</text>
+          <text x="418" y="418">DEMO SCHEME</text>
+        </g>
+        <path d="M26 428h508" stroke="#C5CBD0" stroke-opacity=".18"/>
+      </svg>
+      <figcaption>Схема цеха · демонстрационная планировка пяти боксов</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section class="sec sec-reviews" id="reviews" aria-labelledby="reviews-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <div data-rv>
+        <p class="kicker">Отзывы</p>
+        <h2 class="title" id="reviews-title">Впечатление клиентов <em>о процессе</em>.</h2>
+      </div>
+      <p class="sec-lead" data-rv data-rv-delay="60">Все отзывы ниже — вымышленные демонстрационные тексты. Не являются проверенными отзывами реальных клиентов.</p>
+    </div>
+
+    <div class="reviews">
+      <figure class="review" data-rv>
+        <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+        <blockquote>Понравилось, что смету прислали до работ и объяснили каждую позицию. Машину отдали в оговорённое время.</blockquote>
+        <figcaption><b>Александр М.</b><span>демо-отзыв · плановое ТО</span></figcaption>
+      </figure>
+      <figure class="review" data-rv data-rv-delay="60">
+        <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+        <blockquote>Нашли причину стука, которую до этого не могли определить. Показали изношенные детали и дали рекомендации.</blockquote>
+        <figcaption><b>Дмитрий З.</b><span>демо-отзыв · подвеска</span></figcaption>
+      </figure>
+      <figure class="review" data-rv data-rv-delay="120">
+        <div class="review-stars" aria-label="Оценка 4 из 5">★★★★☆</div>
+        <blockquote>Удобно, что отменили часть работ после диагностики — не пришлось платить за лишнее. Историю обслуживания прислали.</blockquote>
+        <figcaption><b>Марина Л.</b><span>демо-отзыв · тормоза</span></figcaption>
+      </figure>
+      <figure class="review" data-rv data-rv-delay="180">
+        <div class="review-stars" aria-label="Оценка 5 из 5">★★★★★</div>
+        <blockquote>Автопарк обслуживаем здесь: единый счёт, ночная приёмка и понятные статусы по каждому фургону.</blockquote>
+        <figcaption><b>Гранит-Логистик</b><span>демо-отзыв · автопарк</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="sec sec-faq" id="faq" aria-labelledby="faq-title">
+  <div class="wrap faq-grid">
+    <div class="faq-copy">
+      <p class="kicker" data-rv>Вопросы</p>
+      <h2 class="title" id="faq-title" data-rv data-rv-delay="60">Коротко о <em>важном</em>.</h2>
+      <p class="sec-lead" data-rv data-rv-delay="100">Если вопроса нет в списке — оставьте комментарий в заявке, консультант ответит в демо-режиме.</p>
+      <button class="btn line" type="button" data-book-open data-rv data-rv-delay="140">Задать вопрос в заявке</button>
+    </div>
+
+    <div class="faq" data-faq>
+      <details data-rv>
+        <summary>Как записаться на обслуживание?</summary>
+        <div><p>Нажмите «Записаться», выберите услуги, укажите автомобиль и удобное время. Заявка появится в демо-CRM как новая запись с номером MH.</p></div>
+      </details>
+      <details data-rv data-rv-delay="40">
+        <summary>Можно ли выбрать конкретного специалиста?</summary>
+        <div><p>Да. На шаге выбора времени доступен список техников, свободных в выбранный слот. Если специалист не выбран, система предложит свободного.</p></div>
+      </details>
+      <details data-rv data-rv-delay="80">
+        <summary>Сколько длится диагностика?</summary>
+        <div><p>Компьютерная диагностика — около 60 минут, расширенная диагностика двигателя — до 90 минут. Точное время зависит от автомобиля и списка работ.</p></div>
+      </details>
+      <details data-rv data-rv-delay="120">
+        <summary>Нужно ли согласовывать смету до ремонта?</summary>
+        <div><p>Да. Работы начинаются только после согласования. Смету можно согласовать полностью, частично или отклонить — решение сохраняется в истории.</p></div>
+      </details>
+      <details data-rv data-rv-delay="160">
+        <summary>Можно ли привезти свои запчасти?</summary>
+        <div><p>В демо-сценарии можно указать это в комментарии. Сервис подбирает детали по VIN и фиксирует их в смете и заказе.</p></div>
+      </details>
+      <details data-rv data-rv-delay="200">
+        <summary>Где посмотреть историю обслуживания?</summary>
+        <div><p>В демо-системе история хранится в карточке автомобиля в CRM: визиты, работы, детали, пробег и следующая рекомендация.</p></div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACTS ============ -->
+<section class="sec sec-contacts" id="contacts" aria-labelledby="contacts-title">
+  <div class="wrap contacts-grid">
+    <div class="contacts-copy">
+      <p class="kicker" data-rv>Контакты</p>
+      <h2 class="title" id="contacts-title" data-rv data-rv-delay="60">Приезжайте <em>на диагностику</em>.</h2>
+      <p class="sec-lead" data-rv data-rv-delay="100">Демонстрационный адрес и контакты вымышлены. Не используйте их для реальной связи.</p>
+
+      <dl class="contacts-list" data-rv data-rv-delay="140">
+        <div><dt>Адрес</dt><dd>Киев, ул. Инженерная, 12 <span class="tag-demo">демо</span></dd></div>
+        <div><dt>Телефон</dt><dd><a href="tel:+380443801200">+380 44 380 12 00</a></dd></div>
+        <div><dt>Почта</dt><dd><a href="mailto:service@motorhaus.demo">service@motorhaus.demo</a></dd></div>
+        <div><dt>Часы работы</dt><dd>Пн–Сб 08:00–19:00 · Вс — по записи</dd></div>
+      </dl>
+
+      <div class="contacts-actions" data-rv data-rv-delay="180">
+        <button class="btn solid" type="button" data-book-open>Записаться онлайн</button>
+        <a class="btn line" href="/industries/auto/crm/">Открыть демо-CRM</a>
+      </div>
+    </div>
+
+    <div class="contacts-side" data-rv data-rv-delay="100">
+      <div class="contact-card">
+        <p class="contact-card-k">Сервис-консультант</p>
+        <div class="contact-person">
+          <span class="avatar" aria-hidden="true">НВ</span>
+          <div><b>Нина Власова</b><span>приёмка · сметы · коммуникация</span></div>
+        </div>
+        <p class="contact-card-p">Отвечает на заявки, согласовывает смету и держит связь до выдачи автомобиля.</p>
+        <a class="contact-card-a" href="tel:+380443801200">+380 44 380 12 00 <span aria-hidden="true">→</span></a>
+      </div>
+      <div class="contact-map" role="img" aria-label="Схематичная карта расположения демонстрационного сервиса">
+        <svg viewBox="0 0 520 320" aria-hidden="true">
+          <rect width="520" height="320" fill="#0c0f11"/>
+          <g stroke="#ffffff" stroke-opacity=".07">
+            <path d="M0 60h520M0 130h520M0 200h520M0 270h520"/>
+            <path d="M70 0v320M170 0v320M270 0v320M370 0v320M470 0v320"/>
+          </g>
+          <path d="M0 200h520" stroke="#C5CBD0" stroke-opacity=".3" stroke-width="10"/>
+          <path d="M270 0v320" stroke="#C5CBD0" stroke-opacity=".22" stroke-width="7"/>
+          <path d="M0 60h520" stroke="#C5CBD0" stroke-opacity=".16" stroke-width="4"/>
+          <rect x="300" y="215" width="96" height="52" fill="#14171a" stroke="#D99A4E" stroke-opacity=".6"/>
+          <circle cx="348" cy="241" r="7" fill="#D99A4E"/>
+          <circle cx="348" cy="241" r="18" fill="none" stroke="#D99A4E" stroke-opacity=".35"/>
+          <text x="300" y="290" fill="#C5CBD0" font-family="JetBrains Mono, monospace" font-size="10" letter-spacing="1.4">MOTORHAUS · ДЕМО</text>
+          <text x="24" y="30" fill="#8C969E" font-family="JetBrains Mono, monospace" font-size="9" letter-spacing="1.6">SCHEME / NOT A REAL MAP</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="/industries/auto/demo/">
+        <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true">
+          <rect x=".5" y=".5" width="43" height="43" rx="5" fill="none" stroke="currentColor" stroke-opacity=".28"/>
+          <path d="M10 31V14l7 9 7-9v17" fill="none" stroke="#D99A4E" stroke-width="1.8" stroke-linejoin="round"/>
+          <path d="M29 14v17M29 14h6M29 22h5" fill="none" stroke="currentColor" stroke-width="1.5"/>
+        </svg>
+        <span class="brand-tx"><b>MOTORHAUS</b><span>Service &amp; Engineering</span></span>
+      </a>
+      <p>Демонстрационный проект KINETIA. Вымышленный бренд, автомобили, цены и отзывы. Не является реальным автосервисом.</p>
+    </div>
+    <nav class="foot-nav" aria-label="Навигация в подвале">
+      <a href="#services">Услуги</a>
+      <a href="#process">Процесс</a>
+      <a href="#team">Команда</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+    <div class="foot-links">
+      <a href="/industries/auto/crm/">CRM MOTORHAUS</a>
+      <a href="/industries/auto/">KINETIA · Auto</a>
+      <a href="/industries/">Все отрасли</a>
+      <a href="/privacy-policy/">Политика конфиденциальности</a>
+    </div>
+  </div>
+  <div class="wrap foot-base">
+    <span>© <span data-year>2026</span> MOTORHAUS · демо</span>
+    <span>Сделано в KINETIA · демонстрационные данные</span>
+  </div>
+</footer>
+
+<!-- ============ BOOKING ============ -->
+<div class="bk" id="booking" data-booking hidden aria-hidden="true">
+  <div class="bk-scrim" data-bk-close></div>
+  <div class="bk-panel" role="dialog" aria-modal="true" aria-labelledby="bk-title">
+    <header class="bk-head">
+      <div>
+        <p class="bk-kicker">Онлайн-запись · демо</p>
+        <h2 id="bk-title">Запись на обслуживание</h2>
+      </div>
+      <button class="bk-x" type="button" data-bk-close aria-label="Закрыть форму записи">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>
+      </button>
+    </header>
+
+    <ol class="bk-progress" aria-label="Шаги записи">
+      <li data-bk-dot="1" class="on"><b>01</b><span>Услуги</span></li>
+      <li data-bk-dot="2"><b>02</b><span>Автомобиль</span></li>
+      <li data-bk-dot="3"><b>03</b><span>Время</span></li>
+      <li data-bk-dot="4"><b>04</b><span>Контакты</span></li>
+      <li data-bk-dot="5"><b>05</b><span>Готово</span></li>
+    </ol>
+
+    <form class="bk-body" data-bk-form novalidate>
+      <section class="bk-step" data-step="1" aria-labelledby="bk-s1">
+        <h3 id="bk-s1" class="bk-h">Выберите услуги</h3>
+        <p class="bk-sub">Можно выбрать несколько направлений. Итоговое время и стоимость уточнит консультант после осмотра.</p>
+        <div class="bk-cats" role="group" aria-label="Категория услуг"></div>
+        <div class="bk-services" data-bk-services></div>
+        <p class="field-err" data-err="services" role="alert"></p>
+        <label class="field">
+          <span>Комментарий к заявке</span>
+          <textarea data-bk="comment" rows="3" maxlength="400" placeholder="Например: посторонний шум при торможении, удобно утром"></textarea>
+        </label>
+      </section>
+
+      <section class="bk-step" data-step="2" hidden aria-labelledby="bk-s2">
+        <h3 id="bk-s2" class="bk-h">Автомобиль</h3>
+        <p class="bk-sub">Данные нужны, чтобы подобрать работы и детали. VIN и номер кузова можно не указывать.</p>
+        <div class="form-grid">
+          <label class="field"><span>Марка <i>*</i></span><input type="text" data-bk="make" autocomplete="off" placeholder="BMW" required><em class="field-err" data-err="make" role="alert"></em></label>
+          <label class="field"><span>Модель <i>*</i></span><input type="text" data-bk="model" autocomplete="off" placeholder="540i xDrive" required><em class="field-err" data-err="model" role="alert"></em></label>
+          <label class="field"><span>Год <i>*</i></span><input type="number" data-bk="year" min="1950" max="2027" inputmode="numeric" placeholder="2019" required><em class="field-err" data-err="year" role="alert"></em></label>
+          <label class="field"><span>Пробег, км <i>*</i></span><input type="number" data-bk="mileage" min="0" max="1500000" inputmode="numeric" placeholder="98420" required><em class="field-err" data-err="mileage" role="alert"></em></label>
+          <label class="field"><span>Двигатель / модификация</span><input type="text" data-bk="engine" placeholder="3.0 л / 340 л.с."></label>
+          <label class="field"><span>Кузов</span><input type="text" data-bk="body" placeholder="Седан"></label>
+          <label class="field"><span>Госномер <small>необязательно</small></span><input type="text" data-bk="plate" placeholder="AA 1247 IK" maxlength="14" autocomplete="off"></label>
+          <label class="field"><span>VIN <small>необязательно</small></span><input type="text" data-bk="vin" placeholder="MH0DEMO…" maxlength="17" autocomplete="off"></label>
+        </div>
+        <p class="hint-line">Демонстрационные данные. Не вводите реальные персональные данные.</p>
+      </section>
+
+      <section class="bk-step" data-step="3" hidden aria-labelledby="bk-s3">
+        <h3 id="bk-s3" class="bk-h">Удобное время</h3>
+        <p class="bk-sub">Слоты рассчитываются по загрузке боксов и техников в демо-системе.</p>
+        <div class="form-grid form-grid--time">
+          <label class="field"><span>Дата <i>*</i></span><input type="date" data-bk="date" required><em class="field-err" data-err="date" role="alert"></em></label>
+          <label class="field"><span>Специалист <small>необязательно</small></span><select data-bk="tech"><option value="">Любой свободный</option></select></label>
+        </div>
+        <p class="field-label">Свободное время <i>*</i></p>
+        <div class="bk-slots" data-bk-slots aria-live="polite"></div>
+        <p class="field-err" data-err="time" role="alert"></p>
+        <div class="slot-summary" data-bk-slot-summary hidden></div>
+      </section>
+
+      <section class="bk-step" data-step="4" hidden aria-labelledby="bk-s4">
+        <h3 id="bk-s4" class="bk-h">Контактные данные</h3>
+        <p class="bk-sub">Нажимая «Подтвердить запись», вы создаёте демонстрационную запись в общей демо-базе сайта и CRM.</p>
+        <div class="form-grid">
+          <label class="field"><span>Имя и фамилия <i>*</i></span><input type="text" data-bk="name" autocomplete="name" placeholder="Александр Морозов" required><em class="field-err" data-err="name" role="alert"></em></label>
+          <label class="field"><span>Телефон <i>*</i></span><input type="tel" data-bk="phone" autocomplete="tel" placeholder="+380 67 000 00 00" required><em class="field-err" data-err="phone" role="alert"></em></label>
+          <label class="field"><span>Email <small>необязательно</small></span><input type="email" data-bk="email" autocomplete="email" placeholder="name@example.demo"><em class="field-err" data-err="email" role="alert"></em></label>
+          <label class="field"><span>Предпочтительный контакт</span>
+            <select data-bk="preferred"><option value="phone">Телефон</option><option value="email">Email</option><option value="sms">SMS</option></select>
+          </label>
+        </div>
+        <label class="field"><span>Комментарий</span><textarea data-bk="customerComment" rows="2" maxlength="400" placeholder="Удобное время для звонка, особенности автомобиля"></textarea></label>
+        <label class="check">
+          <input type="checkbox" data-bk="consent" required>
+          <span>Согласен с условиями демонстрационного сайта и обработкой введённых данных в локальной демо-базе.</span>
+        </label>
+        <em class="field-err" data-err="consent" role="alert"></em>
+      </section>
+
+      <section class="bk-step bk-done" data-step="5" hidden aria-labelledby="bk-s5">
+        <div class="done-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48" width="40" height="40"><circle cx="24" cy="24" r="21" fill="none" stroke="currentColor" stroke-opacity=".4"/><path d="M15 24.5l6 6 12-13" fill="none" stroke="currentColor" stroke-width="2.4"/></svg>
+        </div>
+        <h3 id="bk-s5" class="bk-h">Заявка создана</h3>
+        <p class="bk-sub">Запись сохранена в демо-базе. Она уже видна в CRM MOTORHAUS в разделе «Записи».</p>
+        <div class="done-card" data-bk-done></div>
+        <div class="done-actions">
+          <a class="btn solid" href="/industries/auto/crm/">Открыть демо-CRM <span class="arw" aria-hidden="true">→</span></a>
+          <button class="btn line" type="button" data-bk-close>Закрыть</button>
+        </div>
+        <p class="hint-line">Демонстрационная запись. SMS, email и звонки не отправляются.</p>
+      </section>
+    </form>
+
+    <footer class="bk-foot" data-bk-foot>
+      <button class="btn ghost sm" type="button" data-bk-prev hidden>Назад</button>
+      <p class="bk-sum" data-bk-summary>Выберите услуги, чтобы продолжить</p>
+      <button class="btn solid sm" type="button" data-bk-next>Далее <span class="arw" aria-hidden="true">→</span></button>
+      <button class="btn solid sm" type="button" data-bk-submit hidden>Подтвердить запись</button>
+    </footer>
+  </div>
+</div>
+
+<div class="toast-stack" data-toasts aria-live="polite" aria-atomic="false"></div>
+
+<script src="/industries/auto/demo/assets/seed.js"></script>
+<script src="/industries/auto/demo/assets/store.js"></script>
+<script src="/industries/auto/demo/assets/auto.js"></script>
+<script type="module" src="/industries/auto/demo/assets/hero3d.js"></script>
+</body>
+</html>
